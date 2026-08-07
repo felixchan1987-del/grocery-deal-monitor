@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+digest_preview.html
+full_digest_preview.html
